@@ -1,6 +1,6 @@
 
 
-## Community Guidlines
+## Community Guidelines
 
 ## Creating a Solution
 
