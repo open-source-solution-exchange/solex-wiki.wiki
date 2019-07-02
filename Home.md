@@ -1,9 +1,9 @@
-# Welcome to the solex-wiki wiki!
 
-## Important Links
 
-## Guidlines
+## Community Guidlines
 
 ## Creating a Solution
 
 ## Opening Issues
+
+## Important Links
